@@ -5,13 +5,14 @@
   "type": "module",
   "scripts": {
     "dev": "wrangler dev ${PORT:+--port $PORT}",
+    "prepare": "lefthook install",
     "types": "wrangler types",
+    "types:check": "wrangler types --check",
     "fmt": "oxfmt --write .",
     "fmt:check": "oxfmt --check .",
     "lint": "oxlint",
     "typecheck": "tsc --noEmit",
-    "test": "node --test",
-    "types:check": "wrangler types --check"
+    "test": "node --test"
   },
   "dependencies": {
     "@lukeed/html": "^1.0.2",
@@ -23,6 +24,7 @@
   "devDependencies": {
     "@canac/oxc-config": "^0.2.0",
     "@types/node": "^26.6.5",
+    "lefthook": "^2.2.4",
     "oxfmt": "^0.72.0",
     "oxlint": "^1.87.0",
     "oxlint-tsgolint": "^7.0.2004",
